@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <title>Контакти</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="menu">
+  <ul>
+  
+      <li><a href="Начало.html" class="active">Начало</a></li>
+            <li><a href="История.html">История</a></li>
+          <li><a href="izvestni-lichnosti.html">Известни личности</a></li>
+            <li><a href="Снимки.html">Снимки</a></li>
+             <li><a href="zabelezhitelnosti.html">Забележителности</a></li>
+            <li><a href="kontacti.html">Контакти</a></li>
+  </ul>
+</nav>
+
+<section class="page contact">
+  <h1>Контакти</h1>
+
+  <div class="contact-wrapper">
+
+    <!-- ИНФОРМАЦИЯ -->
+    <div class="contact-info">
+      <h3>Свържете се с нас</h3>
+      <p><strong>Адрес:</strong> гр. Хаджидимово, пл. „Димо Хаджидимов“ №46</p>
+      <p><strong>Телефон:</strong> +359 7528 2922</p>
+      <p><strong>Email:</strong> obshtina_hadjidimovo@mail.bg</p>
+    </div>
+
+   <form class="contact-form" onsubmit="showSuccess(event)">
+  <input type="text" placeholder="Име" required>
+  <input type="email" placeholder="Email" required>
+  <input type="text" placeholder="Населено място">
+  <input type="text" placeholder="Тема">
+  <textarea placeholder="Вашето съобщение" required></textarea>
+  <button type="submit">Изпрати</button>
+
+  <!-- СЪОБЩЕНИЕ ЗА УСПЕХ -->
+  <p id="success-message">Съобщението е изпратено успешно!</p>
+</form>
+
+
+  </div>
+</section>
+
+</body>
+</html>
